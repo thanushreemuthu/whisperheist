@@ -1,0 +1,6 @@
+{
+  "name": "Whisper Heist",
+  "description": "Handcrafted 3D stop-motion clay diorama demonstrating emergent language and emergent encryption in cooperative–competitive multi-agent reinforcement learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
